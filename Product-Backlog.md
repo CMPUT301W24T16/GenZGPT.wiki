@@ -1,14 +1,14 @@
 This is a Wiki page relating to the tasks in the backlog.
 
-**Half-Way Checkpoint:**
+### Half-Way Checkpoint:
 
 [Table View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/6)
 
 [Backlog View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/1)
 
-**User Stories:**
+### User Stories:
 
-Organizer
+**Organizer**
 
 [US 01.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/1)
 
@@ -30,7 +30,7 @@ Organizer
 
 [US 01.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/11)
 
-Attendee
+**Attendee**
 
 [US 02.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/8)
 
@@ -48,11 +48,11 @@ Attendee
 
 [US 02.06.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/21)
 
-Both
+**Both**
 
 [US 03.02.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/17)
 
-Administrator
+**Administrator**
 
 [US 04.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/19)
 
