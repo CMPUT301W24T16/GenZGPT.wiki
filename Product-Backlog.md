@@ -8,7 +8,7 @@ This is a Wiki page relating to the tasks in the backlog.
 
 **User Stories:**
 
-**Organizer:**
+Organizer
 
 [US 01.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/1)
 
@@ -30,7 +30,7 @@ This is a Wiki page relating to the tasks in the backlog.
 
 [US 01.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/11)
 
-**Attendee:**
+Attendee
 
 [US 02.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/8)
 
@@ -48,7 +48,11 @@ This is a Wiki page relating to the tasks in the backlog.
 
 [US 02.06.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/21)
 
-**Administrator:** 
+Both
+
+[US 03.02.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/17)
+
+Administrator
 
 [US 04.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/19)
 
