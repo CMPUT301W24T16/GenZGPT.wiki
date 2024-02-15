@@ -1,8 +1,8 @@
 Welcome to the GenZGPT wiki!
 
 ##### Table of Contents  
-[CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
-[Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
+* [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
+* [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
 
 
 Feel free to check out the following page for our [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)!
