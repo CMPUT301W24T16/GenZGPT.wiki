@@ -1,5 +1,14 @@
 Welcome to the GenZGPT wiki!
 
+| Name             | CCID          |
+| -----------------| ------------- |
+| Hashim Khawaja   | -             |
+| Daniel Taylor    | -             |
+| Farha Machiwala  | -             |
+| Tyler Steele     | -             |
+| Zach North       | -             |
+| Faique -         | -             |
+
 ##### Table of Contents  
 * [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
