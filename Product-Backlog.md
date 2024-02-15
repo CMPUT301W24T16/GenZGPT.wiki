@@ -30,7 +30,7 @@ This is a Wiki page relating to the tasks in the backlog.
 
 [US 01.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/11)
 
-**Attendee"**
+**Attendee:**
 
 [US 02.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/8)
 
