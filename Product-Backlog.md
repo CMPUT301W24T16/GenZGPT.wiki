@@ -1,6 +1,14 @@
 This is a Wiki page relating to the tasks in the backlog.
 
-**Organizer**
+**Half-Way Checkpoint:**
+
+[Table View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/6)
+
+[Backlog View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/1)
+
+**User Stories:**
+
+**Organizer:**
 
 [US 01.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/1)
 
@@ -18,12 +26,39 @@ This is a Wiki page relating to the tasks in the backlog.
 
 [US 01.07.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/9)
 
-[US 01.08.01 ](https://github.com/CMPUT301W24T16/GenZGPT/issues/10)
+[US 01.08.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/10)
 
 [US 01.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/11)
 
-**Attendee**
+**Attendee"**
 
-**Administrator** 
+[US 02.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/8)
+
+[US 02.02.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/12)
+
+[US 02.02.02](https://github.com/CMPUT301W24T16/GenZGPT/issues/13)
+
+[US 02.02.03](https://github.com/CMPUT301W24T16/GenZGPT/issues/14)
+
+[US 02.03.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/15)
+
+[US 02.04.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/16)
+
+[US 02.05.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/18)
+
+[US 02.06.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/21)
+
+**Administrator:** 
+
+[US 04.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/19)
+
+[US 04.02.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/20)
+
+[US 04.03.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/22)
+
+[US 04.04.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/23)
+
+[US 04.05.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/24)
 
 [US 04.06.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/25)
+
