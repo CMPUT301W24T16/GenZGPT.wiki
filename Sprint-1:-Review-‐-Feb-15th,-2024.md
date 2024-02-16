@@ -13,9 +13,9 @@ To review our tasks for [Project Part 2](https://eclass.srv.ualberta.ca/mod/assi
 
 | Name             | Task Assigned   | Task Comments & Improvements |
 | -----------------| -------------   | -----------------------------|
-| Daniel Taylor    | Storyboard      | Discuss the event tab and minor changes.|  
+| Daniel Taylor    | Storyboard      | Discuss the event tab, add settings to admin and minor changes.|  
 | Faique Ahmad     | CRC cards       | | 
 | Farha Machiwala  | Product Backlog | |
 | Hashim Khawaja   | CRC cards       | |
-| Tyler Steele     | Storyboard      |Discuss the event tab and minor changes.|
+| Tyler Steele     | Storyboard      |Discuss the event tab, add settings to admin and minor changes.|
 | Zach North       | Product Backlog | |
