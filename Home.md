@@ -14,7 +14,7 @@ Create an event management system where attendees check in using QR codes on the
 
 
 ## Preparation (Project Part 2)  
-* [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
+* [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
 * [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
 
