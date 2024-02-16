@@ -7,7 +7,7 @@ Welcome to the GenZGPT wiki!
 | Farha Machiwala  | -             |
 | Tyler Steele     | -             |
 | Zach North       | -             |
-| Faique -         | -             |
+| Faique Ahmad     | -             |
 
 ##### Table of Contents  
 * [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
