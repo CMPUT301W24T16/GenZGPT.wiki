@@ -9,8 +9,13 @@ Welcome to the GenZGPT wiki!
 | Tyler Steele     | tbsteele      |
 | Zach North       | znorth        |
 
-## Table of Contents  
+## Project Description
+Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
+
+
+## Preparation (Project Part 2)  
 * [CRC cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Part-3:-CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
-* [Sprints](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints)
-  > [Sprint 1: Feb 10-16th 2024](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints#sprint-2-feb-10---feb-16th-2024)
+
+## [Sprints](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints)
+[Sprint 1: Feb 10-16th 2024](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints#sprint-2-feb-10---feb-16th-2024)
