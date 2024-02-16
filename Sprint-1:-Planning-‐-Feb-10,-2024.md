@@ -1,3 +1,11 @@
+Attendees:
+Daniel
+Faique
+Farha
+Hashim
+Tyler
+Zach
+
 ### Zach
 * Backlog
 
