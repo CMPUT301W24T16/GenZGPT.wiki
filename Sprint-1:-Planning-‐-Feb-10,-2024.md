@@ -1,10 +1,10 @@
-Attendees:
-Daniel
-Faique
-Farha
-Hashim
-Tyler
-Zach
+**Meeting attendees:**
+- [x] Daniel Taylor
+- [x] Faique Ahmad
+- [x] Farha Machiwala
+- [x] Hashim Khawaja
+- [x] Tyler Steele
+- [x] Zach North
 
 ### Zach
 * Backlog
