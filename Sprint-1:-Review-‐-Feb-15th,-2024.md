@@ -1,10 +1,10 @@
 ## Meeting attendees:
-- [ ] Daniel Taylor
-- [ ] Faique Ahmad
-- [ ] Farha Machiwala
-- [ ] Hashim Khawaja
-- [ ] Tyler Steele
-- [ ] Zach North
+- [x] Daniel Taylor
+- [x] Faique Ahmad
+- [x] Farha Machiwala
+- [x] Hashim Khawaja
+- [x] Tyler Steele
+- [x] Zach North
 
 ## Meeting Agenda:
 To review our tasks for [Project Part 2](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590582) - the creation of a product backlog, user interface mockups and storyboard sequences, and CRC cards.
