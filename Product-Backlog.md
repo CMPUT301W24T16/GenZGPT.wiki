@@ -2,13 +2,13 @@ This is a Wiki page relating to the tasks in the backlog.
 * Story Points are allocated using three sizes (small (s), medium (m), large (l))
 * Risk is assigned using values Low, Medium and High
 
-### Half-Way Checkpoint:
+## Half-Way Checkpoint:
 
 [Table View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/6)
 
 [Backlog View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/1)
 
-### User Stories:
+## User Stories:
 
 **Organizer**
 
