@@ -1,4 +1,6 @@
 This is a Wiki page relating to the tasks in the backlog.
+* Story Points are allocated using three sizes (small (s), medium (m), large (l))
+* Risk is assigned using values Low, Medium and High
 
 ### Half-Way Checkpoint:
 
