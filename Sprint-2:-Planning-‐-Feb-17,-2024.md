@@ -14,8 +14,8 @@ To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 | Name             | Task Assigned   | Task Description
 | -----------------| -------------   | ---------------- 
 | Daniel Taylor    | Create Firebase, basic app template, QR code and Geolocation ||
-| Faique Ahmad     | Event class, organizer, attendee, get stats ||
+| Faique Ahmad     | organizer, attendee ||
 | Farha Machiwala  | Image manager class ||
-| Hashim Khawaja   | - ||
+| Hashim Khawaja   | Event class, get stats||
 | Tyler Steele     | Update storyboards, notifications||
 | Zach North       | Geolocation & QR code ||
