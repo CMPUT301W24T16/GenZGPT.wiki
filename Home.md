@@ -21,3 +21,4 @@ Create an event management system where attendees check in using QR codes on the
 
 ## Sprints
 [Sprint 1: Feb 10-16th 2024](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints#sprint-2-feb-10---feb-16th-2024)
+[Sprint 2: Feb 17-23rd 2024](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprints#sprint-2-feb-17---feb-23th-2024)
