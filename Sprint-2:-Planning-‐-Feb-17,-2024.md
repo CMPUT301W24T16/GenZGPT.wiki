@@ -17,5 +17,5 @@ To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 | Faique Ahmad     | organizer, attendee ||
 | Farha Machiwala  | Image manager class ||
 | Hashim Khawaja   | Event class, get stats||
-| Tyler Steele     | Update storyboards, notifications||
+| Tyler Steele     | Update storyboards, Notifications (User Stories 1.03.01, 1.05.01, 2.03.01)||
 | Zach North       | Geolocation & QR code ||
