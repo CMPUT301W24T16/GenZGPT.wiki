@@ -32,6 +32,10 @@ This is a Wiki page relating to the tasks in the backlog.
 
 [US 01.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/11)
 
+[US 01.10.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/30)
+
+[US 01.11.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/31)
+
 **Attendee**
 
 [US 02.01.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/8)
@@ -49,6 +53,12 @@ This is a Wiki page relating to the tasks in the backlog.
 [US 02.05.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/18)
 
 [US 02.06.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/21)
+
+[US 02.07.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/32)
+
+[US 02.08.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/33)
+
+[US 02.09.01](https://github.com/CMPUT301W24T16/GenZGPT/issues/34)
 
 **Both**
 
