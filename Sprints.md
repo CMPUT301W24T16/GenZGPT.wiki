@@ -10,3 +10,4 @@
 
 ### Sprint 3: Feb 24 - Feb 30, 2024
 * [Sprint 3: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-3:-Planning-%E2%80%90-Feb-24,-2024)
+* [Sprint 3: Stand up](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-3:-Stand-up-%E2%80%90-Feb-28,-2024)
