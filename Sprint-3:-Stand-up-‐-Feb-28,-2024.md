@@ -7,15 +7,17 @@
 - [x] Zach North
 
 ## Meeting Agenda:
-To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584) - develop a usable, interactive, mobile application, refine the object-oriented design and produce tests. Tasks have been assigned to each group member and we have collectively set a due date of Feb 23 to review our work. Reminder to include Javadocs.
+To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7590584) - develop a usable, interactive, mobile application, refine the object-oriented design and produce tests. Tasks have been assigned to each group member.
+* app screenshots
+* testing - all main methods
 
 ## Tasks Assignment:
 
-| Name             | Task Assigned   | Task Description
+| Name             | Task Assigned   | Progress
 | -----------------| -------------   | ---------------- 
-| Daniel Taylor    | QR code, Geolocation, nav bar| looking to test if QR works|
-| Faique Ahmad     | organizer, attendee | created the skeleton code for organizer, attendee user, and role|
-| Farha Machiwala  | Image manager class|  just need to test camera|
+| Daniel Taylor    | UML| looking to test if QR works| created firebase project, QR code and geolocation, Camera class
+| Faique Ahmad     | organizer, attendee | attendee, organizer and user classes |
+| Farha Machiwala  | Image manager class|  upload images from gallery - need to include camera functionality |
 | Hashim Khawaja   | Event class, get stats| implement the event class and finalize eventstats class|
-| Tyler Steele     | Update storyboards, notifications| Continued iteration and testing of notifications|
-| Zach North       | Geolocation and QR code | testing and implementation|
+| Tyler Steele     | Update storyboards, notifications| fixed storyboards|
+| Zach North       | Geolocation and QR code | geolocation - not tested yet, QR code|
