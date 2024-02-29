@@ -4,7 +4,7 @@ This is a Wiki page relating to the tasks in the backlog.
 
 ## Half-Way Checkpoint:
 
-[Table View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/6)
+[Half-Way Checkpoint Stories](https://github.com/orgs/CMPUT301W24T16/projects/1/views/6)
 
 [Backlog View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/1)
 
