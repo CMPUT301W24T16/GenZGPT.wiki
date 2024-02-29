@@ -1,6 +1,6 @@
 ### Sprint 1: Feb 10 - Feb 16, 2024
 * [Sprint 1: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-1:-Planning-%E2%80%90-Feb-10,-2024)
-* [Sprint 1: Standup](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-1:-Standup-%E2%80%90-Feb-14,-2024)
+* [Sprint 1: Stand up](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-1:-Stand-up-%E2%80%90-Feb-14,-2024)
 * [Sprint 1: Review](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-1:-Review-%E2%80%90-Feb-15,-2024)
 
 ### Sprint 2: Feb 17 - Feb 23, 2024
