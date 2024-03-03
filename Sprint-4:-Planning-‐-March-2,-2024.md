@@ -3,7 +3,7 @@
 - [x] Faique Ahmad
 - [x] Farha Machiwala
 - [x] Hashim Khawaja
-- [] Tyler Steele
+- [x] Tyler Steele
 - [x] Zach North
 
 ## Meeting Agenda:
