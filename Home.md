@@ -19,7 +19,7 @@ Create an event management system where attendees check in using QR codes on the
 * [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
 
 ## Half-Way Checkpoint (Project Part 3)
-* [UML Diagrams]()
+* [UML Diagrams](https://github.com/CMPUT301W24T16/GenZGPT/wiki/UML)
 * [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
 
