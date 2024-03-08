@@ -17,5 +17,5 @@ To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 | Faique Ahmad     |  |organizer, attendee|
 | Farha Machiwala  | US 01.04.01, US 04.02.01 |Image manager class|
 | Hashim Khawaja   | US 01.02.01, 04.01.01, US 02.04.01|Event class, get stats|
-| Tyler Steele     | US 1.03.01, US 1.05.01, US 2.03.0 |Update storyboards, Notifications|
+| Tyler Steele     | US 1.03.01, US 1.05.01, US 2.03.0 |Update storyboards, Notifications (US 01.03.01, US 02.03.01)|
 | Zach North       | US 01.01.01, US 02.01.01 |Geolocation & QR code|
