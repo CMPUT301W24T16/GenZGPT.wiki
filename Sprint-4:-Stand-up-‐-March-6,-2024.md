@@ -17,5 +17,5 @@ To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 | Faique Ahmad     | organizer, attendee, UML
 | Farha Machiwala  | Image manager class, Javadocs, tests
 | Hashim Khawaja   | Event class, some tests
-| Tyler Steele     | Update storyboards, notifications, xmls
+| Tyler Steele     | Implemented Navbar code, Made all the Mockups
 | Zach North       | Geolocation and QR code
