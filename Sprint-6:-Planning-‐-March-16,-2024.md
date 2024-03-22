@@ -2,7 +2,7 @@
 - [x] Daniel Taylor
 - [x] Faique Ahmad
 - [x] Farha Machiwala
-- [] Hashim Khawaja
+- [ ] Hashim Khawaja
 - [x] Tyler Steele
 - [x] Zach North
 
