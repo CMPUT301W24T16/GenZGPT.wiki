@@ -2,7 +2,7 @@
 - [x] Daniel Taylor
 - [x] Faique Ahmad
 - [x] Farha Machiwala
-- [] Hashim Khawaja
+- [ ] Hashim Khawaja
 - [x] Tyler Steele
 - [x] Zach North
 
@@ -13,7 +13,7 @@ To review [Project Part 4](https://eclass.srv.ualberta.ca/mod/assign/view.php?id
 
 | Name             | Task Comments 
 | -----------------| -------------   |
-| Daniel Taylor    | QR code done, updated Firebase code,  
+| Daniel Taylor    | QR code done, updated Firebase code  
 | Faique Ahmad     | Done with QR code generation
 | Farha Machiwala  | Adding gallery functionality for user profile images
 | Hashim Khawaja   | Created a new method in the Firebase to get events that a specific user is attending so it can be shown in main, created xml for main page and event info to be shown in main page
