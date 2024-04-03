@@ -13,9 +13,9 @@ To discuss [Project Part 4](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 
 | Name             | Task Updates   
 | -----------------| -------------   
-| Daniel Taylor    | 
+| Daniel Taylor    | working on limiting attendees and reusing QR code - make dialog fragment 
 | Faique Ahmad     | 
 | Farha Machiwala  | 
-| Hashim Khawaja   | 
-| Tyler Steele     | 
-| Zach North       | 
+| Hashim Khawaja   | Working on UI, edit name of event
+| Tyler Steele     | Working on deterministically generated images, notifications
+| Zach North       | Working on geolocation
