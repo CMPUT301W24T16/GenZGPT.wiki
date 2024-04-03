@@ -18,4 +18,4 @@ To review [Project Part 4](https://eclass.srv.ualberta.ca/mod/assign/view.php?id
 | Farha Machiwala  | Adding gallery functionality for user profile images
 | Hashim Khawaja   | Created a new method in the Firebase to get events that a specific user is attending so it can be shown in main, created xml for main page and event info to be shown in main page
 | Tyler Steele     | Navigation - created parent and subclasses.
-| Zach North       | Geolocation done
+| Zach North       | Geolocation switch done
