@@ -52,14 +52,14 @@ Create an event management system where attendees check in using QR codes on the
 * Sprint 6: March 16 - March 22, 2024
   * [Sprint 6: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-6:-Planning-%E2%80%90-March-16,-2024)
   * [Sprint 6: Stand up]()
-  * [Sprint 6: Review](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-5-Planning-%E2%80%90-March-9th)
+  * [Sprint 6: Review]()
 
 * Sprint 7: March 23 - March 30, 2024
-  * [Sprint 6: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-6:-Planning-%E2%80%90-March-16,-2024)
+  * [Sprint 6: Planning]()
   * [Sprint 6: Stand up](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-7:-Stand-up-%E2%80%90-March-27,-2024)
-  * [Sprint 6: Review](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-5-Planning-%E2%80%90-March-9th)
+  * [Sprint 6: Review]()
 
 * Sprint 8: March 31 - April 7, 2024
-  * [Sprint 6: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-6:-Planning-%E2%80%90-March-16,-2024)
+  * [Sprint 6: Planning]()
   * [Sprint 6: Stand up](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-8:-Stand-up-%E2%80%90-April-3,-2024)
-  * [Sprint 6: Review](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-5-Planning-%E2%80%90-March-9th)
+  * [Sprint 6: Review]()
