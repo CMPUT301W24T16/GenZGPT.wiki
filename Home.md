@@ -51,7 +51,7 @@ Create an event management system where attendees check in using QR codes on the
 
 * Sprint 6: March 16 - March 22, 2024
   * [Sprint 6: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-6:-Planning-%E2%80%90-March-16,-2024)
-  * [Sprint 6: Stand up]()
+  * Sprint 6: Stand up
   * [Sprint 6: Review](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-6:-Review-%E2%80%90-March-22,-2024)
 
 * Sprint 7: March 23 - March 30, 2024
