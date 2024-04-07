@@ -16,6 +16,6 @@ To discuss [Project Part 3](https://eclass.srv.ualberta.ca/mod/assign/view.php?i
 | Daniel Taylor    | QR code sign-in, marketing QR code, Firebase to get event by name and id, Geolocation, Notifications using tokens, reusing QR codes
 | Faique Ahmad     | 
 | Farha Machiwala  | Deleting profile pictures for users and event images, working on uploading images from camera.
-| Hashim Khawaja   | Frontend for the event, sign-in button,  
+| Hashim Khawaja   | Frontend for the event, sign-in button
 | Tyler Steele     | fixed app sign-in, going to work on deterministically generated images
 | Zach North       | Geolocation - shows a pop-up. working on displaying a map view.
