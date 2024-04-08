@@ -23,6 +23,11 @@ Create an event management system where attendees check in using QR codes on the
 * [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
 
+## Final Project (Project Part 4)
+* [UML Diagrams](https://github.com/CMPUT301W24T16/GenZGPT/wiki/UML)
+* [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
+* [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
+
 ## Sprints
 * Sprint 1: Feb 10 - Feb 16, 2024
   * [Sprint 1: Planning](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Sprint-1:-Planning-%E2%80%90-Feb-10,-2024)
