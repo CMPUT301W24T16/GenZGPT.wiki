@@ -16,11 +16,11 @@ Create an event management system where attendees check in using QR codes on the
 ## Preparation (Project Part 2)  
 * [CRC Cards](https://github.com/CMPUT301W24T16/GenZGPT/wiki/CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
-* [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
+* [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard-%E2%80%90-Part-3)
 
 ## Half-Way Checkpoint (Project Part 3)
 * [UML Diagrams](https://github.com/CMPUT301W24T16/GenZGPT/wiki/UML-%E2%80%90-Part-3)
-* [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard)
+* [Storyboard](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Storyboard-%E2%80%90-Part-3)
 * [Product Backlog](https://github.com/CMPUT301W24T16/GenZGPT/wiki/Product-Backlog)
 
 ## Final Project (Project Part 4)
