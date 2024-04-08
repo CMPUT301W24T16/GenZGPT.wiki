@@ -4,7 +4,7 @@
 # Storyboard Images:
 
 ## Main Page StoryBoard
-![Main pages](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/ca056510-c289-4ebb-a2e9-30f788438676)
+![Main pages](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/4fed530e-94f2-421c-aca9-21cf8f9ac8c6)
 
 ## Attendee StoryBoard
 ![Attendee](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/a11aabf1-229c-477f-8732-a03f2de0ca73)
