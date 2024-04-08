@@ -10,7 +10,9 @@
 ![Attendee (1)](https://github.com/CMPUT301W24T16/GenZGPT/assets/97560927/f07dfa88-fe1d-4869-a462-bdfbdb45d344)
 
 ## Organizer StoryBoard
-![Organizer](https://github.com/CMPUT301W24T16/GenZGPT/assets/97560927/80161b6c-e266-4777-b90e-6cc37e05b68e)
+![Organizer](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/9564969c-a47c-4a08-b88c-dba030b9ae89)
 
 ## Administrator StoryBoard
-![Administrator](https://github.com/CMPUT301W24T16/GenZGPT/assets/97560927/3ddcf7d2-0e20-442b-8168-c254da071909)
+![Administrator](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/c8151724-8259-44cf-b260-2699622922c3)
+
+
