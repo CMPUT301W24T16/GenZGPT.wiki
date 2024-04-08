@@ -4,7 +4,7 @@ This is a Wiki page relating to the tasks in the backlog.
 
 ## Final Checkpoint:
 
-[User Stories]()
+[User Stories](https://github.com/orgs/CMPUT301W24T16/projects/1/views/7)
 
 [Backlog View](https://github.com/orgs/CMPUT301W24T16/projects/1/views/1)
 
