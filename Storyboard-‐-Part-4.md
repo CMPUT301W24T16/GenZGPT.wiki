@@ -7,7 +7,7 @@
 ![Main pages](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/ca056510-c289-4ebb-a2e9-30f788438676)
 
 ## Attendee StoryBoard
-![Attendee (1)](https://github.com/CMPUT301W24T16/GenZGPT/assets/97560927/f07dfa88-fe1d-4869-a462-bdfbdb45d344)
+![Attendee](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/a11aabf1-229c-477f-8732-a03f2de0ca73)
 
 ## Organizer StoryBoard
 ![Organizer](https://github.com/CMPUT301W24T16/GenZGPT/assets/90117523/9564969c-a47c-4a08-b88c-dba030b9ae89)
